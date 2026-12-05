@@ -6,6 +6,8 @@ A used R3G (CNY 30–40) + a cheap buck module + one 10k SMD resistor is all it 
 
 **USB power mod + Type-C data port.**
 
+> If the current requirement is modest (e.g. under 2A), **simply swapping R296 for 10k (≈ 2.6A) is enough — no extra power module needed**; a separate 5V buck module is only required when you need more current and more stable power.
+
 ![R3G front](/images/R3G正面1.png)
 
 ![R3G front](/images/R3G正面2.png)
