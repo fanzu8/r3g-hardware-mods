@@ -2,7 +2,7 @@
 
 [中文](/README.md) | English
 
-A used R3G (CNY 30–40) + a cheap buck module + one 10k SMD resistor is all it takes to bring this old router back to life.
+A used R3G (CNY 30–40) + one 10k resistor is all it takes to bring this old router back to life.
 
 **USB power mod + Type-C data port.**
 
