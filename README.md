@@ -26,6 +26,10 @@
 
 详细参考改造记录 [Xiaomi-R3G-USB-typec.md](/Xiaomi-R3G-USB-typec.md)
 
+## 刷机记录
+
+免小米账号刷 Breed + Padavan 的完整记录：[Xiaomi-R3G-flash-breed-padavan.md](/Xiaomi-R3G-flash-breed-padavan.md)
+
 ## 相关链接
 
 - 老毛子 Padavan 固件：<https://opt.cn2qq.com/padavan/>（`MI-R3G_3.4.3.9-099.trx`；版本 **3.4.3.9-099_24-06-1**）

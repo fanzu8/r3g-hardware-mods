@@ -26,6 +26,10 @@ No changes on the back side.
 
 Detailed build log: [Xiaomi-R3G-USB-typec.en.md](/Xiaomi-R3G-USB-typec.en.md)
 
+## Flashing notes
+
+Full Breed + Padavan flashing guide (no Xiaomi account): [Xiaomi-R3G-flash-breed-padavan.en.md](/Xiaomi-R3G-flash-breed-padavan.en.md)
+
 ## Links
 
 - Padavan firmware: <https://opt.cn2qq.com/padavan/> (`MI-R3G_3.4.3.9-099.trx`; version **3.4.3.9-099_24-06-1**)
